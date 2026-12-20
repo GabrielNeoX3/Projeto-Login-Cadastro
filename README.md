@@ -1,27 +1,45 @@
-# Bem vindo ao meu Projeto [Gabriel Ribeiro Pinto / NeoX3]!
+# Telas de Login e Cadastro
 
-# Projeto -> tela de Login e Cadastro
+Projeto em **HTML e CSS** com telas de login e cadastro, criado para fixar conhecimentos de formulários, navegação entre páginas, posicionamento de elementos e responsividade.
 
-Um projeto mais simples de HTML e CSS apenas para fixar conhecimentos de formulários, navegação de paginas, posicionamento de elementos na tela e responsividade.
+## Telas
 
-## Screenshots
+### Login
 
-Login
-![App Screenshot](/assets/Login.png)
+![Tela de login](/assets/Login.png)
 
-Cadastro
-![App Screenshot](/assets/Cadastro.png)
+### Cadastro
 
-Responsivo
-![App Screenshot](/assets/Responsivo.png)
+![Tela de cadastro](/assets/Cadastro.png)
 
-Descubra **minhas habilidades** e como elas podem **ser úteis na sua empresa!**
+### Layout responsivo
 
-Redes Sociais:
+![Layout responsivo](/assets/Responsivo.png)
 
-* [Instagram](https://www.instagram.com/g.ribeiro.p/)
-* [Linkedin](https://www.linkedin.com/in/gabriel-ribeiro-pinto/)
-* [Email](gabriel.grp@gmail.com)
-* [Portifólio](https://gabrielneox3.github.io/Portifolio-Profissional/)
-* [GitHub](https://github.com/GabrielNeoX3)
-* [Discord](https://discord.com/invite/9VFdTpNGfJ)
+## Tecnologias
+
+- HTML5, com formulários de conta
+- CSS3, com layout e adaptação para telas menores
+
+## Estrutura
+
+```text
+Projeto-Login-Cadastro/
+├── index.html     # tela de login
+├── cadastro.html  # tela de cadastro
+├── style.css
+└── assets/        # capturas de tela e imagens de apoio
+```
+
+## Como executar
+
+```bash
+git clone https://github.com/GabrielNeoX3/Projeto-Login-Cadastro.git
+cd Projeto-Login-Cadastro
+```
+
+Depois, abra o `index.html` no navegador. Não é necessário instalar dependências.
+
+## Autor
+
+[Gabriel Ribeiro Pinto (NeoX3)](https://github.com/GabrielNeoX3) · [LinkedIn](https://www.linkedin.com/in/gabriel-ribeiro-pinto/) · [Instagram](https://www.instagram.com/g.ribeiro.p/) · gabriel.grp@gmail.com
